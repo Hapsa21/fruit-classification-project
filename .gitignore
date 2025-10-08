@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environment folders
+venv/
+env/
+.env
+
+# IDE and editor folders
+.vscode/
+.idea/
+
+# Large dataset folders (add your dataset folder if it's in the project)
+# /dataset/
